@@ -3,6 +3,8 @@ const path = require("path");
 
 const root = __dirname;
 const domain = "https://forge-fantasy.com";
+const assetVersion = "20260505-fantasy-male";
+const adsenseScript = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9964281401178617" crossorigin="anonymous"></script>';
 const navItems = [
   ["Dark Elf", "dark-elf-name-generator"],
   ["Orc", "orc-name-generator"],
@@ -10,6 +12,7 @@ const navItems = [
   ["Elf", "elf-name-generator"],
   ["High Elf", "high-elf-name-generator"],
   ["Wood Elf", "wood-elf-name-generator"],
+  ["Fantasy Male", "fantasy-male-name-generator"],
   ["Fantasy Female", "fantasy-female-name-generator"],
   ["Villain", "villain-name-generator"]
 ];
@@ -117,6 +120,23 @@ const pages = {
     use: "Use villain names for novels, RPG campaigns, recurring rivals, cursed rulers, corrupt mentors, and shadowy organizations. In writing, the name can set the reader's expectations before the villain appears. In a campaign, the lore snippet can become a rumor, wanted poster, prophecy, or final reveal. For character creation, pair the meaning with a sympathetic wound so the antagonist has more depth than a title alone.",
     related: ["dark-elf-name-generator", "orc-name-generator", "dwarf-name-generator", "elf-name-generator"]
   },
+  "fantasy-male-name-generator": {
+    type: "Fantasy Male",
+    data: "fantasyMale",
+    title: "Fantasy Male Name Generator (With Meaning & Lore) | Forge Fantasy",
+    description: "Generate fantasy male names with meanings and lore for heroes, knights, princes, rangers, mages, and storytellers.",
+    intro: "Create fantasy male names for heroes, knights, princes, rangers, mages, mercenaries, scholars, and wanderers. Each result includes a meaning and short lore snippet.",
+    sampleName: "Aldric Dawnmere",
+    sampleMeaning: "Guardian of the First Dawn",
+    sampleLore: "Raised near the old border road, he learned that courage often begins as responsibility.",
+    article: [
+      "A fantasy male name can sound heroic, noble, rugged, scholarly, haunted, or quietly practical depending on the character you want to build. The best names do not only announce strength. They suggest background, pressure, and a role inside the story. A knightly name such as Aldric Brightshield feels different from a road-worn name like Merek Longstride, and both can belong to compelling characters. Tone matters because a name is often the reader's first clue about status, culture, and expectation.",
+      "The naming structure usually pairs a strong first name with a surname tied to place, family, oath, weapon, season, or reputation. First names can be crisp and grounded, like Cedric or Garron, or more lyrical and high fantasy, like Eryndor or Xavian. Surnames such as Dawnmere, Ironvale, Stormhaven, or Oathmere add worldbuilding texture. They can imply a family estate, a battlefield, a lost keep, a knightly order, or a symbolic trait the character has not yet earned.",
+      "Culturally, these names draw from broad heroic fantasy, medieval romance, frontier roads, royal courts, old houses, and wandering adventurers. The goal is original literary flavor rather than copying any protected setting. A strong fantasy male name should leave room for complexity. The character may be brave but uncertain, noble but exiled, charming but burdened, or ordinary until the story asks something extraordinary of him. The meaning and lore help turn a name into a starting point for conflict."
+    ],
+    use: "Use these names for fantasy novels, RPG characters, campaign NPCs, noble families, wandering swordsmen, young heirs, rival knights, and mysterious strangers. In writing, the surname can suggest homeland, reputation, or an inherited burden. In RPG campaigns, the lore snippet can become a background bond, a secret oath, or a reason for leaving home. For character creation, pair the name with a flaw, keepsake, mentor, and personal vow.",
+    related: ["fantasy-female-name-generator", "villain-name-generator", "elf-name-generator", "dwarf-name-generator"]
+  },
   "fantasy-female-name-generator": {
     type: "Fantasy Female",
     data: "fantasyFemale",
@@ -209,7 +229,8 @@ function generatorPage(slug, page) {
     <meta name="description" content="${page.description}">
     <link rel="canonical" href="${domain}/${slug}/">
     <link rel="stylesheet" href="../styles.css">
-    <script src="../script.js" defer></script>
+    ${adsenseScript}
+    <script src="../script.js?v=${assetVersion}" defer></script>
     <script type="application/ld+json">${faqJson(type)}</script>
   </head>
   <body data-generator="${page.data}">
@@ -256,7 +277,8 @@ fs.writeFileSync(path.join(root, "about", "index.html"), `<!doctype html>
     <meta name="description" content="Learn about Forge Fantasy, a fantasy name generator site for writers, RPG creators, and storytellers.">
     <link rel="canonical" href="${domain}/about/">
     <link rel="stylesheet" href="../styles.css">
-    <script src="../script.js" defer></script>
+    ${adsenseScript}
+    <script src="../script.js?v=${assetVersion}" defer></script>
   </head>
   <body>
     <header class="site-header"><div class="brand-wrap"><a class="brand" href="../">Forge Fantasy</a><p class="tagline">Forge Names. Build Worlds.</p></div><nav class="nav" aria-label="Main navigation">${nav("", "../")}</nav></header>
@@ -275,7 +297,8 @@ fs.writeFileSync(path.join(root, "privacy-policy", "index.html"), `<!doctype htm
     <meta name="description" content="Read the Forge Fantasy privacy policy, including cookies, analytics, Google AdSense, third-party ads, and opt-out choices.">
     <link rel="canonical" href="${domain}/privacy-policy/">
     <link rel="stylesheet" href="../styles.css">
-    <script src="../script.js" defer></script>
+    ${adsenseScript}
+    <script src="../script.js?v=${assetVersion}" defer></script>
   </head>
   <body>
     <header class="site-header"><div class="brand-wrap"><a class="brand" href="../">Forge Fantasy</a><p class="tagline">Forge Names. Build Worlds.</p></div><nav class="nav" aria-label="Main navigation">${nav("", "../")}</nav></header>
@@ -297,7 +320,8 @@ fs.writeFileSync(path.join(root, "contact", "index.html"), `<!doctype html>
     <meta name="description" content="Contact Forge Fantasy with questions, feedback, corrections, and fantasy name generator suggestions.">
     <link rel="canonical" href="${domain}/contact/">
     <link rel="stylesheet" href="../styles.css">
-    <script src="../script.js" defer></script>
+    ${adsenseScript}
+    <script src="../script.js?v=${assetVersion}" defer></script>
   </head>
   <body>
     <header class="site-header"><div class="brand-wrap"><a class="brand" href="../">Forge Fantasy</a><p class="tagline">Forge Names. Build Worlds.</p></div><nav class="nav" aria-label="Main navigation">${nav("", "../")}</nav></header>

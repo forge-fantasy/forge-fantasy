@@ -53,6 +53,60 @@ const generators = {
       "Use this name for a dark elf whose beauty, grief, and cunning have all survived betrayal."
     ]
   },
+  fantasyMale: {
+    first: [
+      "Aldric", "Bastian", "Cedric", "Darian", "Eldric", "Faelar", "Garron", "Hadrian", "Ivaron", "Jareth",
+      "Kaelen", "Lucan", "Maeron", "Nolan", "Orin", "Percival", "Quentin", "Roderic", "Soren", "Theron",
+      "Ulric", "Valen", "Wystan", "Xavian", "Yorick", "Zareth", "Alaric", "Bromwell", "Corwin", "Daven",
+      "Eryndor", "Fenric", "Galen", "Hawthorne", "Iskander", "Jorren", "Kieran", "Leoric", "Merek", "Tavian"
+    ],
+    last: [
+      "Ashbourne", "Brightshield", "Crownfall", "Dawnmere", "Emberhall", "Frostvale", "Graysword", "Highcrest", "Ironvale", "Kingsward",
+      "Lionmere", "Moonfield", "Northguard", "Oakenshield", "Proudspire", "Queensford", "Ravenhart", "Stormhaven", "Thornfield", "Umberhall",
+      "Valebrook", "Westmere", "Yewguard", "Zephyrkeep", "Amberfall", "Blackmere", "Cinderford", "Dragonmere", "Eagleford", "Falconcrest",
+      "Goldhaven", "Hearthward", "Ivorybrook", "Jadefield", "Knightvale", "Longstride", "Morningshield", "Nightford", "Oathmere", "Pineward"
+    ],
+    meanings: [
+      "Guardian of the First Dawn", "Shield Beneath the Old Crown", "Wanderer with a Lion Heart", "Keeper of the Broken Oath", "Blade of the Western Gate",
+      "Heir to the Ember Hall", "Light Against the Winter Road", "Voice of the Loyal Banner", "Storm Rider of the High Pass", "Friend of Hearth and Sword",
+      "The Patient Prince in Exile", "Honor Carried Through Ash", "Oak Root Beneath the Throne", "Bright Hand of the Last Watch", "Courage Under a Quiet Star",
+      "The Road-Bound Heir", "Sword That Refuses the Dark", "Lantern of the Fallen Keep", "Faithful Son of the Valley", "The North Wind's Promise",
+      "Crownless Knight of Mercy", "Flame Guard of the Old Wall", "Raven Friend at Twilight", "Vow Spoken Before Sunrise", "Hunter of the Silver Trail",
+      "The Gentle Hammer of Justice", "Warrior of the Open Gate", "Dreamer Beneath Iron Skies", "Bearer of the Golden Map", "The Last Laugh Before Battle"
+    ],
+    lore: [
+      "Raised near the old border road, he learned that courage often begins as responsibility.",
+      "His family lost a keep to treachery, leaving him with a name heavier than armor.",
+      "He carries a sword inherited from someone braver than history remembers.",
+      "A wandering seer once claimed his shadow would cross three kingdoms before coming home.",
+      "He smiles easily, but his oaths are carved into him like runes.",
+      "This name suits a knight, ranger, prince, mercenary, scholar, or reluctant heir.",
+      "He left court with a sealed letter, a tired horse, and no plan to return unchanged.",
+      "A village still tells stories about the winter he stood alone at the bridge.",
+      "His greatest strength is not the blade at his side, but the people who trust him.",
+      "He knows the difference between glory and duty, though he is still learning the cost.",
+      "A bronze ring on his hand marks a promise made beside a dying fire.",
+      "He was trained for command but keeps choosing compassion over easy victory.",
+      "The name carries warmth, resolve, and the ache of unfinished quests.",
+      "He may be noble by blood, humble by choice, and dangerous when cornered.",
+      "A raven follows his road whenever old trouble begins to stir.",
+      "His homeland remembers him as a boy; the wider world may remember him as a legend.",
+      "He trusts maps, old songs, and the instincts of people ignored by kings.",
+      "A broken banner in his pack is the only proof of a battle no one admits happened.",
+      "He fights best when protecting someone who has no reason to trust him.",
+      "This character could begin as a sellsword and end as the heart of a rebellion.",
+      "His name belongs in a tavern song, a royal secret, or a battlefield rumor.",
+      "He was given a title he never wanted and a burden he could not refuse.",
+      "A forgotten shrine glows whenever he speaks his full name.",
+      "He knows how to mend tack, sharpen steel, and keep frightened companions moving.",
+      "His story starts with a small mercy that changes the shape of a kingdom.",
+      "The old road seems to recognize his footsteps.",
+      "He is haunted less by enemies than by promises he failed to keep.",
+      "A queen once offered him a reward; he asked for safe passage for strangers instead.",
+      "He carries hope like a practical tool, not a pretty idea.",
+      "Use this name for a fantasy male character with honor, conflict, and room to grow."
+    ]
+  },
   fantasyFemale: {
     first: [
       "Adelina", "Aurelia", "Brienne", "Celestia", "Elowen", "Fiora", "Isolde", "Liora", "Maribel", "Rowena",
