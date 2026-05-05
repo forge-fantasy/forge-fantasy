@@ -387,7 +387,8 @@ p {
   box-shadow: 0 0 18px var(--neon-soft);
 }
 
-.ad-block {
+.ad-block,
+.ad-placeholder {
   display: grid;
   min-height: 250px;
   place-items: center;
