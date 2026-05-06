@@ -70,13 +70,49 @@ main a:not(.generator-card) {
 }
 
 .brand {
-  font-size: clamp(1.55rem, 4.5vw, 3.75rem);
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
   line-height: 0.9;
   font-weight: 800;
   letter-spacing: 0;
-  text-shadow:
-    0 0 18px rgba(213, 162, 83, 0.24),
-    0 8px 34px rgba(0, 0, 0, 0.45);
+  color: var(--text);
+  display: inline-block;
+  animation: pulsate-3d 3s infinite ease-in-out;
+}
+
+@keyframes pulsate-3d {
+  0% {
+    transform: scale(1);
+    color: #f4f0e8;
+    text-shadow: 
+      1px 1px 0px #d5a253, 
+      2px 2px 0px #a66d28, 
+      3px 3px 0px #82521c, 
+      4px 4px 0px #5e3a13, 
+      0 0 18px rgba(213, 162, 83, 0.24), 
+      0 8px 34px rgba(0, 0, 0, 0.45);
+  }
+  50% {
+    transform: scale(1.05);
+    color: #ffffff;
+    text-shadow: 
+      2px 2px 0px #d5a253, 
+      4px 4px 0px #a66d28, 
+      6px 6px 0px #82521c, 
+      8px 8px 0px #5e3a13, 
+      0 0 30px rgba(213, 162, 83, 0.8), 
+      0 15px 45px rgba(0, 0, 0, 0.6);
+  }
+  100% {
+    transform: scale(1);
+    color: #f4f0e8;
+    text-shadow: 
+      1px 1px 0px #d5a253, 
+      2px 2px 0px #a66d28, 
+      3px 3px 0px #82521c, 
+      4px 4px 0px #5e3a13, 
+      0 0 18px rgba(213, 162, 83, 0.24), 
+      0 8px 34px rgba(0, 0, 0, 0.45);
+  }
 }
 
 .brand-wrap {
@@ -486,4 +522,151 @@ button.secondary:hover {
   button {
     width: 100%;
   }
+}
+
+
+/* Favorites Modal & Nav */
+.nav-favorites {
+  background: transparent;
+  color: var(--accent);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.6rem 0.75rem;
+  font-size: 0.95rem;
+  cursor: pointer;
+  min-height: auto;
+  font-weight: normal;
+}
+.nav-favorites:hover {
+  border-color: var(--neon);
+  background: rgba(40, 247, 223, 0.1);
+  color: var(--text);
+  box-shadow: 0 0 18px var(--neon-soft);
+}
+
+/* Bulk Results List */
+.bulk-results {
+  margin-top: 2rem;
+  display: grid;
+  gap: 1rem;
+}
+.bulk-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.03);
+}
+.bulk-name {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+.bulk-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+.bulk-actions button {
+  min-height: auto;
+  padding: 0.4rem 0.7rem;
+  font-size: 0.9rem;
+}
+
+/* Modal Overlay */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(4px);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+.modal-overlay.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+.modal-content {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 2rem;
+  width: 90%;
+  max-width: 600px;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: var(--shadow);
+}
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+.modal-header h2 {
+  margin: 0;
+}
+.close-modal {
+  background: transparent;
+  color: var(--muted);
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 0;
+  min-height: auto;
+}
+.close-modal:hover {
+  color: var(--text);
+  background: transparent;
+  box-shadow: none;
+}
+.fav-item {
+  padding: 1rem;
+  border-bottom: 1px solid var(--line);
+}
+.fav-item:last-child {
+  border-bottom: none;
+}
+.fav-name {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: var(--accent);
+  margin-bottom: 0.5rem;
+  display: flex;
+  justify-content: space-between;
+}
+.fav-remove {
+  background: transparent;
+  color: #ff5555;
+  border: 1px solid rgba(255, 85, 85, 0.3);
+  padding: 0.2rem 0.5rem;
+  font-size: 0.8rem;
+}
+.fav-remove:hover {
+  background: rgba(255, 85, 85, 0.1);
+  box-shadow: none;
+}
+.fav-details p {
+  margin: 0.2rem 0;
+  font-size: 0.95rem;
+}
+.empty-fav {
+  text-align: center;
+  color: var(--muted);
+  padding: 2rem 0;
+}
+
+
+.bulk-name {
+  cursor: pointer;
+  transition: color 0.2s;
+}
+.bulk-name:hover {
+  color: var(--neon);
+  text-decoration: underline;
 }

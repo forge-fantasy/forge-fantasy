@@ -1,0 +1,202 @@
+[
+  {
+    "name": "Oris",
+    "lore": "A queen once offered him a reward; he asked for safe passage for strangers instead."
+  },
+  {
+    "name": "Corion",
+    "lore": "He was given a title he never wanted and a burden he could not refuse."
+  },
+  {
+    "name": "Wyntas",
+    "lore": "A broken banner in his pack is the only proof of a battle no one admits happened."
+  },
+  {
+    "name": "Iven",
+    "lore": "A bronze ring on his hand marks a promise made beside a dying fire."
+  },
+  {
+    "name": "Yorar",
+    "lore": "A village still tells stories about the winter he stood alone at the bridge."
+  },
+  {
+    "name": "Gaelan",
+    "lore": "His story starts with a small mercy that changes the shape of a kingdom."
+  },
+  {
+    "name": "Alden",
+    "lore": "A village still tells stories about the winter he stood alone at the bridge."
+  },
+  {
+    "name": "Phaeren",
+    "lore": "His name belongs in a tavern song, a royal secret, or a battlefield rumor."
+  },
+  {
+    "name": "Rhen",
+    "lore": "He was given a title he never wanted and a burden he could not refuse."
+  },
+  {
+    "name": "Nerer",
+    "lore": "A bronze ring on his hand marks a promise made beside a dying fire."
+  },
+  {
+    "name": "Eryos",
+    "lore": "He may be noble by blood, humble by choice, and dangerous when cornered."
+  },
+  {
+    "name": "Dorrer",
+    "lore": "A queen once offered him a reward; he asked for safe passage for strangers instead."
+  },
+  {
+    "name": "Vandin",
+    "lore": "A broken banner in his pack is the only proof of a battle no one admits happened."
+  },
+  {
+    "name": "Yorus",
+    "lore": "He was trained for command but keeps choosing compassion over easy victory."
+  },
+  {
+    "name": "Vandos",
+    "lore": "A queen once offered him a reward; he asked for safe passage for strangers instead."
+  },
+  {
+    "name": "Danath",
+    "lore": "The old road seems to recognize his footsteps."
+  },
+  {
+    "name": "Joren",
+    "lore": "He is haunted less by enemies than by promises he failed to keep."
+  },
+  {
+    "name": "Uriath",
+    "lore": "A forgotten shrine glows whenever he speaks his full name."
+  },
+  {
+    "name": "Ilyas",
+    "lore": "He left court with a sealed letter, a tired horse, and no plan to return unchanged."
+  },
+  {
+    "name": "Yvan",
+    "lore": "He was given a title he never wanted and a burden he could not refuse."
+  },
+  {
+    "name": "Sylen",
+    "lore": "Raised near the old border road, he learned that courage often begins as responsibility."
+  },
+  {
+    "name": "Aldor",
+    "lore": "A raven follows his road whenever old trouble begins to stir."
+  },
+  {
+    "name": "Eryor",
+    "lore": "This character could begin as a sellsword and end as the heart of a rebellion."
+  },
+  {
+    "name": "Jacan",
+    "lore": "His story starts with a small mercy that changes the shape of a kingdom."
+  },
+  {
+    "name": "Beric",
+    "lore": "He may be noble by blood, humble by choice, and dangerous when cornered."
+  },
+  {
+    "name": "Corel",
+    "lore": "He knows how to mend tack, sharpen steel, and keep frightened companions moving."
+  },
+  {
+    "name": "Lorus",
+    "lore": "A forgotten shrine glows whenever he speaks his full name."
+  },
+  {
+    "name": "Dorror",
+    "lore": "The old road seems to recognize his footsteps."
+  },
+  {
+    "name": "Bramer",
+    "lore": "The name carries warmth, resolve, and the ache of unfinished quests."
+  },
+  {
+    "name": "Phaeran",
+    "lore": "The old road seems to recognize his footsteps."
+  },
+  {
+    "name": "Eryel",
+    "lore": "He carries a sword inherited from someone braver than history remembers."
+  },
+  {
+    "name": "Phaerus",
+    "lore": "He knows how to mend tack, sharpen steel, and keep frightened companions moving."
+  },
+  {
+    "name": "Maelen",
+    "lore": "His greatest strength is not the blade at his side, but the people who trust him."
+  },
+  {
+    "name": "Caelos",
+    "lore": "His homeland remembers him as a boy; the wider world may remember him as a legend."
+  },
+  {
+    "name": "Rhas",
+    "lore": "He was given a title he never wanted and a burden he could not refuse."
+  },
+  {
+    "name": "Zanlan",
+    "lore": "He carries hope like a practical tool, not a pretty idea."
+  },
+  {
+    "name": "Gaelion",
+    "lore": "A wandering seer once claimed his shadow would cross three kingdoms before coming home."
+  },
+  {
+    "name": "Jacion",
+    "lore": "His family lost a keep to treachery, leaving him with a name heavier than armor."
+  },
+  {
+    "name": "Fennen",
+    "lore": "His family lost a keep to treachery, leaving him with a name heavier than armor."
+  },
+  {
+    "name": "Neren",
+    "lore": "His homeland remembers him as a boy; the wider world may remember him as a legend."
+  },
+  {
+    "name": "Lian",
+    "lore": "He fights best when protecting someone who has no reason to trust him."
+  },
+  {
+    "name": "Kiaren",
+    "lore": "A forgotten shrine glows whenever he speaks his full name."
+  },
+  {
+    "name": "Silion",
+    "lore": "Raised near the old border road, he learned that courage often begins as responsibility."
+  },
+  {
+    "name": "Ivor",
+    "lore": "A forgotten shrine glows whenever he speaks his full name."
+  },
+  {
+    "name": "Uriin",
+    "lore": "A raven follows his road whenever old trouble begins to stir."
+  },
+  {
+    "name": "Danan",
+    "lore": "A broken banner in his pack is the only proof of a battle no one admits happened."
+  },
+  {
+    "name": "Aethis",
+    "lore": "He fights best when protecting someone who has no reason to trust him."
+  },
+  {
+    "name": "Kaelas",
+    "lore": "He trusts maps, old songs, and the instincts of people ignored by kings."
+  },
+  {
+    "name": "Ilyic",
+    "lore": "His homeland remembers him as a boy; the wider world may remember him as a legend."
+  },
+  {
+    "name": "Dorren",
+    "lore": "He fights best when protecting someone who has no reason to trust him."
+  }
+]
