@@ -262,6 +262,149 @@ p {
   align-items: start;
 }
 
+.generator-image-placeholder {
+  display: grid;
+  min-height: clamp(220px, 34vw, 360px);
+  margin: 0;
+  overflow: hidden;
+  place-items: end start;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background:
+    radial-gradient(circle at 78% 20%, rgba(244, 240, 232, 0.18), transparent 16rem),
+    linear-gradient(135deg, rgba(40, 247, 223, 0.12), rgba(213, 162, 83, 0.12)),
+    linear-gradient(135deg, #181820, #101014);
+  box-shadow: var(--shadow);
+  position: relative;
+}
+
+.generator-image-placeholder::before {
+  position: absolute;
+  inset: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 6px;
+  content: "";
+  pointer-events: none;
+}
+
+.generator-image-placeholder::after {
+  position: absolute;
+  top: 18%;
+  right: 10%;
+  width: clamp(90px, 18vw, 180px);
+  aspect-ratio: 1;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 50%;
+  background:
+    radial-gradient(circle, rgba(255, 255, 255, 0.2), transparent 58%),
+    radial-gradient(circle at 38% 30%, rgba(40, 247, 223, 0.24), transparent 34%),
+    rgba(0, 0, 0, 0.18);
+  box-shadow: 0 0 38px rgba(40, 247, 223, 0.16);
+  content: "";
+}
+
+.generator-image-placeholder > div {
+  max-width: 560px;
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  position: relative;
+  z-index: 1;
+}
+
+.generator-image-placeholder span {
+  display: block;
+  margin-bottom: 0.7rem;
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.generator-image-placeholder strong {
+  display: block;
+  color: var(--text);
+  font-size: clamp(1.8rem, 5vw, 3.8rem);
+  line-height: 0.95;
+}
+
+.generator-image-placeholder p {
+  max-width: 34rem;
+  margin: 1rem 0 0;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.generator-image img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.generator-image figcaption {
+  width: 100%;
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  background: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.72));
+  position: relative;
+  z-index: 1;
+}
+
+.generator-image figcaption span {
+  display: block;
+  margin-bottom: 0.6rem;
+}
+
+.generator-image figcaption strong {
+  display: block;
+  max-width: 680px;
+}
+
+.image-darkElf,
+.image-villain,
+.image-demon {
+  background:
+    radial-gradient(circle at 76% 22%, rgba(132, 61, 180, 0.28), transparent 15rem),
+    linear-gradient(135deg, rgba(40, 247, 223, 0.08), rgba(100, 22, 48, 0.38)),
+    linear-gradient(135deg, #18121f, #100d14);
+}
+
+.image-woodElf,
+.image-elf {
+  background:
+    radial-gradient(circle at 76% 22%, rgba(74, 150, 88, 0.34), transparent 15rem),
+    linear-gradient(135deg, rgba(40, 247, 223, 0.08), rgba(33, 92, 53, 0.34)),
+    linear-gradient(135deg, #121c18, #0e1411);
+}
+
+.image-highElf,
+.image-angel,
+.image-fantasyFemale {
+  background:
+    radial-gradient(circle at 76% 22%, rgba(235, 214, 142, 0.28), transparent 15rem),
+    linear-gradient(135deg, rgba(40, 247, 223, 0.09), rgba(213, 162, 83, 0.26)),
+    linear-gradient(135deg, #1c1a22, #111016);
+}
+
+.image-orc,
+.image-dwarf,
+.image-dragon {
+  background:
+    radial-gradient(circle at 76% 22%, rgba(190, 74, 46, 0.28), transparent 15rem),
+    linear-gradient(135deg, rgba(40, 247, 223, 0.08), rgba(129, 62, 29, 0.34)),
+    linear-gradient(135deg, #1d1713, #100f0d);
+}
+
+.image-kingdom,
+.image-city,
+.image-fantasyMale {
+  background:
+    radial-gradient(circle at 76% 22%, rgba(73, 119, 166, 0.28), transparent 15rem),
+    linear-gradient(135deg, rgba(40, 247, 223, 0.1), rgba(81, 87, 135, 0.26)),
+    linear-gradient(135deg, #141823, #101014);
+}
+
 .generator-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
