@@ -3,7 +3,7 @@ const path = require("path");
 
 const root = __dirname;
 const domain = "https://forge-fantasy.com";
-const assetVersion = "20260522-policy-pages";
+const assetVersion = "20260529-language-translator";
 const contactEmail = "forgefantasy2026@gmail.com";
 const adsenseScript = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9964281401178617" crossorigin="anonymous"></script>';
 const navItems = [
@@ -223,6 +223,10 @@ function nav(current, prefix = "../") {
   return navItems.map(([label, slug]) => `<a ${slug === current ? 'aria-current="page" ' : ""}href="${prefix}${slug}/">${label}</a>`).join("");
 }
 
+function languageControl() {
+  return `<div class="language-control" aria-label="Language translator"><span id="languageLabel">Language</span><div class="language-menu"><button id="languageToggle" class="language-toggle" type="button" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="languageLabel languageToggle">English</button><div id="languageOptions" class="language-options" role="listbox" aria-labelledby="languageLabel"><button type="button" role="option" data-lang="">English</button><button type="button" role="option" data-lang="es">Spanish</button><button type="button" role="option" data-lang="fr">French</button><button type="button" role="option" data-lang="nl">Dutch</button><button type="button" role="option" data-lang="zh-CN">Chinese</button><button type="button" role="option" data-lang="ru">Russian</button></div></div><div id="google_translate_element" aria-hidden="true"></div></div>`;
+}
+
 function footer(prefix = "../") {
   return `<footer class="site-footer"><nav class="footer-links" aria-label="Footer navigation"><a href="${prefix}privacy-policy/">Privacy Policy</a><a href="${prefix}terms-of-use/">Terms of Use</a><a href="${prefix}disclaimer/">Disclaimer</a><a href="${prefix}contact/">Contact</a><a href="${prefix}about/">About</a><a href="${prefix}sitemap.xml">Sitemap</a></nav><p>Forge Fantasy. Forge Names. Build Worlds.</p></footer>`;
 }
@@ -296,6 +300,7 @@ function generatorPage(slug, page) {
     <header class="site-header">
       <div class="brand-wrap"><a class="brand" href="../">Forge Fantasy</a><p class="tagline">Forge Names. Build Worlds.</p></div>
       <nav class="nav" aria-label="Main navigation">${nav(slug)}</nav>
+      ${languageControl()}
     </header>
     <main class="page-shell">
       <section class="intro"><h1>${type} Name Generator</h1><p>${page.intro}</p></section>
@@ -344,7 +349,7 @@ fs.writeFileSync(path.join(root, "about", "index.html"), `<!doctype html>
     <script src="../script.js?v=${assetVersion}" defer></script>
   </head>
   <body>
-    <header class="site-header"><div class="brand-wrap"><a class="brand" href="../">Forge Fantasy</a><p class="tagline">Forge Names. Build Worlds.</p></div><nav class="nav" aria-label="Main navigation">${nav("", "../")}</nav></header>
+    <header class="site-header"><div class="brand-wrap"><a class="brand" href="../">Forge Fantasy</a><p class="tagline">Forge Names. Build Worlds.</p></div><nav class="nav" aria-label="Main navigation">${nav("", "../")}</nav>${languageControl()}</header>
     <main class="page-shell"><section class="content-section"><p class="eyebrow">About</p><h1>About Forge Fantasy</h1><p>Forge Fantasy helps writers, RPG creators, and storytellers generate names with lore.</p><p>The site is built for quick inspiration: choose a generator, create a name, and use the lore snippet as a spark for a character, faction, place, or scene.</p></section><div class="ad-placeholder ad-inline">Advertisement</div></main>
     ${footer()}
   </body>
@@ -364,7 +369,7 @@ fs.writeFileSync(path.join(root, "privacy-policy", "index.html"), `<!doctype htm
     <script src="../script.js?v=${assetVersion}" defer></script>
   </head>
   <body>
-    <header class="site-header"><div class="brand-wrap"><a class="brand" href="../">Forge Fantasy</a><p class="tagline">Forge Names. Build Worlds.</p></div><nav class="nav" aria-label="Main navigation">${nav("", "../")}</nav></header>
+    <header class="site-header"><div class="brand-wrap"><a class="brand" href="../">Forge Fantasy</a><p class="tagline">Forge Names. Build Worlds.</p></div><nav class="nav" aria-label="Main navigation">${nav("", "../")}</nav>${languageControl()}</header>
     <main class="page-shell">
       <section class="content-section"><p class="eyebrow">Privacy policy</p><h1>Privacy Policy</h1><p>Forge Fantasy is a fantasy name generator website. The generator runs in your browser and does not require an account to use.</p><h2>Data Collection</h2><p>Forge Fantasy may collect basic usage information such as pages visited, approximate device type, browser type, referring pages, and general traffic patterns. If you contact us by email, we may use your email address and message content to respond to you.</p><h2>Cookies</h2><p>This site may use cookies or similar technologies to remember preferences, measure traffic, improve performance, and support advertising. You can disable cookies through your browser settings, but some features or ad experiences may work differently.</p><h2>Google AdSense and Advertising</h2><p>Forge Fantasy may use Google AdSense in the future to display advertisements. Google and other third-party ad vendors may use cookies to serve ads based on your prior visits to this and other websites.</p><h2>Third-Party Ad Vendors</h2><p>Third-party vendors, including Google, may use advertising cookies, measurement tools, and similar technologies to personalize ads, limit repeated ads, and measure ad performance. These vendors may collect information according to their own privacy policies.</p><h2>Opting Out of Personalized Ads</h2><p>You can opt out of personalized ads from Google by visiting <a href="https://www.google.com/settings/ads">Google Ads Settings</a>. You can also learn more about advertising choices at <a href="https://www.aboutads.info/choices/">aboutads.info</a>.</p></section>
       <div class="ad-placeholder ad-inline">Advertisement</div>
@@ -387,7 +392,7 @@ fs.writeFileSync(path.join(root, "contact", "index.html"), `<!doctype html>
     <script src="../script.js?v=${assetVersion}" defer></script>
   </head>
   <body>
-    <header class="site-header"><div class="brand-wrap"><a class="brand" href="../">Forge Fantasy</a><p class="tagline">Forge Names. Build Worlds.</p></div><nav class="nav" aria-label="Main navigation">${nav("", "../")}</nav></header>
+    <header class="site-header"><div class="brand-wrap"><a class="brand" href="../">Forge Fantasy</a><p class="tagline">Forge Names. Build Worlds.</p></div><nav class="nav" aria-label="Main navigation">${nav("", "../")}</nav>${languageControl()}</header>
     <main class="page-shell"><section class="content-section"><p class="eyebrow">Contact</p><h1>Contact Forge Fantasy</h1><p>Have a generator request, correction, ad inquiry, or idea for Forge Fantasy?</p><p>Email: <a href="mailto:${contactEmail}">${contactEmail}</a></p></section><div class="ad-placeholder ad-inline">Advertisement</div></main>
     ${footer()}
   </body>
@@ -407,7 +412,7 @@ fs.writeFileSync(path.join(root, "terms-of-use", "index.html"), `<!doctype html>
     <script src="../script.js?v=${assetVersion}" defer></script>
   </head>
   <body>
-    <header class="site-header"><div class="brand-wrap"><a class="brand" href="../">Forge Fantasy</a><p class="tagline">Forge Names. Build Worlds.</p></div><nav class="nav" aria-label="Main navigation">${nav("", "../")}</nav></header>
+    <header class="site-header"><div class="brand-wrap"><a class="brand" href="../">Forge Fantasy</a><p class="tagline">Forge Names. Build Worlds.</p></div><nav class="nav" aria-label="Main navigation">${nav("", "../")}</nav>${languageControl()}</header>
     <main class="page-shell">
       <section class="content-section"><p class="eyebrow">Terms</p><h1>Terms of Use</h1><p>By using Forge Fantasy, you agree to use this website and its fantasy name generators responsibly and in accordance with these terms.</p><h2>Use of the Site</h2><p>Forge Fantasy is provided as a creative inspiration tool for writers, RPG creators, worldbuilders, and storytellers. You may use the generators to create ideas for characters, places, factions, campaigns, stories, and personal projects.</p><h2>Generated Names and Lore</h2><p>Generated names and lore snippets are intended as creative starting points. You may adapt generated results for your own projects, including commercial creative projects, but you are responsible for reviewing important names before publication. Forge Fantasy does not guarantee that any generated result is unique, unused elsewhere, or suitable for every legal or publishing need.</p><h2>Original Website Content</h2><p>The website design, written page content, generator structure, and local word banks belong to Forge Fantasy unless otherwise noted. Please do not copy, republish, scrape, or redistribute full pages or large parts of the site as your own competing resource.</p><h2>Acceptable Use</h2><p>You agree not to misuse the site, interfere with its operation, attempt unauthorized access, overload the service with automated requests, or use the content for unlawful purposes.</p><h2>Ads and External Links</h2><p>Forge Fantasy may display advertisements, affiliate links, or links to third-party websites. Those third parties may have their own terms and privacy policies, and Forge Fantasy is not responsible for external websites or services.</p><h2>Changes to These Terms</h2><p>These terms may be updated as Forge Fantasy grows. Continued use of the site after updates means you accept the revised terms.</p><h2>Contact</h2><p>Questions about these terms can be sent to <a href="mailto:${contactEmail}">${contactEmail}</a>.</p></section>
       <div class="ad-placeholder ad-inline">Advertisement</div>
@@ -430,7 +435,7 @@ fs.writeFileSync(path.join(root, "disclaimer", "index.html"), `<!doctype html>
     <script src="../script.js?v=${assetVersion}" defer></script>
   </head>
   <body>
-    <header class="site-header"><div class="brand-wrap"><a class="brand" href="../">Forge Fantasy</a><p class="tagline">Forge Names. Build Worlds.</p></div><nav class="nav" aria-label="Main navigation">${nav("", "../")}</nav></header>
+    <header class="site-header"><div class="brand-wrap"><a class="brand" href="../">Forge Fantasy</a><p class="tagline">Forge Names. Build Worlds.</p></div><nav class="nav" aria-label="Main navigation">${nav("", "../")}</nav>${languageControl()}</header>
     <main class="page-shell">
       <section class="content-section"><p class="eyebrow">Disclaimer</p><h1>Disclaimer</h1><p>Forge Fantasy provides fantasy names and lore snippets for entertainment, writing inspiration, RPG preparation, and worldbuilding. The site does not provide legal, publishing, trademark, or professional advice.</p><h2>Creative Inspiration</h2><p>Generated names and lore are meant to spark ideas. While Forge Fantasy avoids protected fantasy universes and recognizable copyrighted settings, you should still review names before using them in a published or commercial project.</p><h2>No Guarantee of Uniqueness</h2><p>Because names can be created, adapted, or used by many people across the internet and in fiction, Forge Fantasy cannot guarantee that a generated name is unique or free from all possible conflicts.</p><h2>Advertisements and Affiliate Links</h2><p>Forge Fantasy may display advertisements or affiliate links in the future. Advertising networks and external websites may collect data according to their own policies. Sponsored or third-party content does not represent an endorsement of every claim, product, or service shown.</p><h2>External Websites</h2><p>Links to other websites are provided for convenience or context. Forge Fantasy is not responsible for the content, availability, or policies of third-party websites.</p><h2>Contact</h2><p>Questions about this disclaimer can be sent to <a href="mailto:${contactEmail}">${contactEmail}</a>.</p></section>
       <div class="ad-placeholder ad-inline">Advertisement</div>

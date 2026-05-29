@@ -1085,8 +1085,137 @@ function setCopyLabel(text) {
   }, 1400);
 }
 
+window.googleTranslateElementInit = function googleTranslateElementInit() {
+  if (!window.google?.translate || !document.querySelector("#google_translate_element")) {
+    return;
+  }
+
+  new window.google.translate.TranslateElement(
+    {
+      autoDisplay: false,
+      includedLanguages: "en,es,fr,nl,zh-CN,ru",
+      layout: window.google.translate.TranslateElement.InlineLayout.SIMPLE,
+      pageLanguage: "en"
+    },
+    "google_translate_element"
+  );
+};
+
+function loadTranslator() {
+  if (!document.querySelector("#google_translate_element") || document.querySelector("#google-translate-script")) {
+    return;
+  }
+
+  const script = document.createElement("script");
+  script.id = "google-translate-script";
+  script.src = "https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit";
+  script.defer = true;
+  document.head.appendChild(script);
+}
+
+function readTranslationLanguage() {
+  const match = document.cookie.match(/(?:^|;\s*)googtrans=([^;]+)/);
+
+  if (!match) {
+    return "";
+  }
+
+  const parts = decodeURIComponent(match[1]).split("/");
+  return parts[2] || "";
+}
+
+function setTranslationCookie(language) {
+  const value = language ? `/en/${language}` : "/en/en";
+  const baseCookie = `googtrans=${encodeURIComponent(value)}; path=/; max-age=31536000`;
+  document.cookie = baseCookie;
+
+  if (!/^(localhost|127\.0\.0\.1)$/.test(window.location.hostname) && window.location.hostname.includes(".")) {
+    document.cookie = `${baseCookie}; domain=.${window.location.hostname.replace(/^www\./, "")}`;
+  }
+}
+
+function setupLanguageSelector() {
+  const toggle = document.querySelector("#languageToggle");
+  const options = document.querySelector("#languageOptions");
+  const buttons = Array.from(document.querySelectorAll("#languageOptions [data-lang]"));
+
+  if (!toggle || !options || !buttons.length) {
+    return;
+  }
+
+  const currentLanguage = readTranslationLanguage();
+  const currentButton = buttons.find((button) => button.dataset.lang === currentLanguage) || buttons[0];
+
+  toggle.textContent = currentButton.textContent;
+  currentButton.setAttribute("aria-selected", "true");
+
+  function closeMenu() {
+    options.classList.remove("is-open");
+    toggle.setAttribute("aria-expanded", "false");
+  }
+
+  toggle.addEventListener("click", () => {
+    const isOpen = options.classList.toggle("is-open");
+    toggle.setAttribute("aria-expanded", String(isOpen));
+  });
+
+  buttons.forEach((button) => {
+    button.addEventListener("click", () => {
+      buttons.forEach((item) => item.removeAttribute("aria-selected"));
+      button.setAttribute("aria-selected", "true");
+      toggle.textContent = button.textContent;
+      closeMenu();
+      setTranslationCookie(button.dataset.lang || "");
+      window.location.reload();
+    });
+  });
+
+  document.addEventListener("click", (event) => {
+    if (!event.target.closest(".language-control")) {
+      closeMenu();
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      closeMenu();
+    }
+  });
+}
+
+function setupHiddenGoogleSelect() {
+  const selectedLanguage = readTranslationLanguage();
+  const googleSelect = document.querySelector(".goog-te-combo");
+
+  if (!selectedLanguage || !googleSelect) {
+    return;
+  }
+
+  googleSelect.value = selectedLanguage;
+  googleSelect.dispatchEvent(new Event("change"));
+}
+
+window.addEventListener("load", () => {
+  window.setTimeout(setupHiddenGoogleSelect, 800);
+});
+
+function setupLegacyLanguageSelector() {
+  const selector = document.querySelector("#languageSelect");
+
+  if (!selector) {
+    return;
+  }
+
+  selector.addEventListener("change", () => {
+    setTranslationCookie(selector.value);
+    window.location.reload();
+  });
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   createStarfield();
+  loadTranslator();
+  setupLanguageSelector();
 
   const type = document.body.dataset.generator;
   const result = document.querySelector("#nameResult");
